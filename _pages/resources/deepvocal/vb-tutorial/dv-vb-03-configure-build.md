@@ -98,9 +98,9 @@ Ignore this section of the phonetic dictionary. It is meant to be used for thing
 
 ### 6: Tail Symbol List (Optional)
 
-These are symbols that can be at the end of phonemes. While I do not know how exactly to use them in the editor yet, I know that this file is formatted the same as the consonant and independent files. This is used for the list of things such as ending breaths and vocal fry.
+These are symbols that can be at the end of phonemes. They're entered in the editor as if they're jsut normal CV/V characters. This is used for the list of things such as ending breaths and vocal fry.
 
-From what I can tell, DeepVocal has one of these by default, `-`. You don't need to add it here. It is automatically placed at the end of notes that are at the end of a phrase. As with the independent symbol list, you don't actually need to add anything here unless your reclist has phonemes for it.
+DeepVocal has one of these by default, `-`. You don't need to add it here. It is automatically placed at the end of notes that are at the end of a phrase. As with the independent symbol list, you don't actually need to add anything here unless your reclist has phonemes for it.
 
 Once you're done making the dictionary, make sure to run the check one last time and fix any errors. If it works, it will say "OK! Pass!" which I find very funny. You can now close the phonetic dictionary window, and make sure to save the voicebank!
 
