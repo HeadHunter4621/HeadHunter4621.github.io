@@ -143,7 +143,7 @@ There are 6 types of markers in DeepVocal: `CP`, `PP`, `VSP`, `VEP`, `SP`, and `
 
 For CV phonemes, the phonemes align to an OTO's parameters like this (not quite the same, but very similar). 
 
-* `CP` (Offset): This stands for "Consonant Point." You place this at the very start of the consonant for stop consonants and in the middle (or start of the stable portion) of nasal/fricative consonants (these are sometimes called continuants). If it is a `-CV` phoneme, this goes right when the sound starts.
+* `CP` (Offset): This stands for "Connection Point." This is treated like the left blank (or offset) in UTAU, and it's where the previous VX phoneme will connect to the CV. For stop consonants (`p`, `t`, `k`, etc.), it usually goes either a tiny bit before the consonant starts or right at the point where the sound starts. For nasal/fricative consonants (`h`, `z`, `m`, etc.), it goes somewhere in the middle of the consonant. for `-CV` samples, it goes slightly before the sound starts. 
 
 * `PP` (Preutterance): This stands for "Preutterance Point." It goes right at the end of the consonant sound start of the vowel sound. For phonemes like `kya`, it goes **before** the `y` sound.
 
@@ -151,11 +151,11 @@ For CV phonemes, the phonemes align to an OTO's parameters like this (not quite 
 
 * `VEP` (Cutoff): This stands for "Vowel End Point." It goes a little bit before the vowel stops being stable. It's the end of the part that's stretched and the end of the sample.
 
-For VX and Independent phonemes, there are only 2 types of marker, and in my opinion they're so much simpler
+For VX and Independent phonemes, there are only 2 types of marker, and in my opinion they're a bit easier to understand
 
 * `SP`: This stands for "Start Point." It marks the start of the VX/Independent phoneme. For VX and tail phonemes, this is placed at the point of the vowel where it is no longer stable. For independent phonemes, this is at the start of the sound.
 
-* `EP`: This stands for "End Point." It marks the end of the VX/Independent phoneme and goes at the very start of the next phoneme. For stop consonants such as `k`, this is as soon as the silence starts. For fricatives/voiced phonemes (continuants), this is immediately at the point where the consonant sound is stable (generally a very short time after the vowel ends). For VV phonemes, this is immediately when the sound becomes the next vowel, though I may be doing this wrong (the timing for my VV phonemes is always a bit messed up). I'll have to do some experimentation with that. For independent and tail phonemes, this marker goes at the end of the sound.
+* `EP`: This stands for "End Point." It marks the end of the VX/Independent phoneme and goes at the very start of the next phoneme. For stop consonants such as `k`, this is as soon as the silence starts. For fricatives/voiced phonemes (continuants), this is immediately at the point where the consonant sound is stable (generally a very short time after the vowel ends). For VV phonemes, this is immediately when the sound becomes the next vowel. For independent and tail phonemes, this marker goes at the end of the sound.
 
 Have fun configuring all of the samples! Here are some examples to how they're supposed to be configured:
 
@@ -166,7 +166,7 @@ Have fun configuring all of the samples! Here are some examples to how they're s
 `-a`:
 ![image-center](/assets/images/resources/deepvocal-vb-tutorial/example_-a.png){: .align-center}
 
-`a` (In this example VSP and VEP are backwards. they should be in the opposite order, sorry!):
+`a` (In this screenshot I placed VSP and VEP in the wrong order, sorry! They should be swapped.):
 ![image-center](/assets/images/resources/deepvocal-vb-tutorial/example_a.png){: .align-center}
 
 `-se`:
